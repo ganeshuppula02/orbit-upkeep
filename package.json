@@ -1,0 +1,9 @@
+{
+  "name": "orbit-upkeep",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A support assistant for D2C brands that stays correct after launch: source conflicts, policy-change re-tests, ticket replay and handoff with context",
+  "type": "module",
+  "scripts": { "dev": "node dev-server.js", "eval": "node evals/run.js" },
+  "engines": { "node": ">=18" }
+}
