@@ -2,7 +2,7 @@
 
 **The support assistant that stays correct after launch, and shows its proof.**
 
-Live demo: _(add the Vercel link here)_
+**Live demo: https://orbit-upkeep-ganesh.vercel.app**
 
 ![Policy change re-test](screenshot-policy-change.png)
 
